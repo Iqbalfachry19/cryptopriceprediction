@@ -1,0 +1,9 @@
+{
+    "filters": 21,
+    "kernel_size": 2,
+    "lstm_units": 80,
+    "dropout": 0.19813582385985706,
+    "epochs": 70,
+    "batch_size": 45,
+    "learning_rate": 0.004627058625456668
+}
